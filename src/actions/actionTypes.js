@@ -1,0 +1,11 @@
+export const UPDATE_USER = 'UPDATE_USER';
+export const UPDATE_USERHS = 'UPDATE_USERHS';
+export const UPDATE_THONGBAO="UPDATE_THONGBAO";
+export const UPDATE_THONGBAOROUTE="UPDATE_THONGBAOROUTE";
+export const UPDATE_INTRO="UPDATE_INTRO";
+//alert
+export const SHOW_PROCESS = 'SHOW_PROCESS';
+export const HIDE_ALERT = 'HIDE_ALERT';
+export const SHOW_ALERT="SHOW_ALERT";
+export const HIDE_PROCESS="HIDE_PROCESS";
+export const REDIRECT="REDIRECT"; 

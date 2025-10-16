@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "837635262915",
+    "firebase_url": "https://api-project-837635262915.firebaseio.com",
+    "project_id": "api-project-837635262915",
+    "storage_bucket": "api-project-837635262915.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837635262915:android:94878d9986db5ca28bd576",
+        "android_client_info": {
+          "package_name": "com.babuqr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "837635262915-e4b72c5aauvrme96gjh8sji33b6k58i7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF09crxHyFHevm__Z8KXcdvQ8FHAf4DrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "837635262915-e4b72c5aauvrme96gjh8sji33b6k58i7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "837635262915-rgggtja8chooq1elcf32vo19ifvdfapd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "info.cuatoi.notification"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
